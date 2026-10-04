@@ -1,5 +1,7 @@
 # Tutorial: memely-saas-template
 
+[Live Preview](https://memely-saas-template.vercel.app/)
+
 `memely.ai` is an **AI-powered SaaS platform** designed to *automate viral meme video creation* for social media channels like TikTok and Instagram. It helps businesses *save significant time and cost* by generating trending content and scheduling posts automatically, providing a complete marketing pipeline solution.
 
 
